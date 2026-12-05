@@ -46,7 +46,9 @@
 فایل `deploy/cloudflared.yml.example` را به `~/.cloudflared/config.yml` کپی کنید،
 `<TUNNEL-ID>` و دامنه را جایگزین کنید، سپس:
 
-    sudo cloudflared --config ~/.cloudflared/config.yml service install
+    sudo mkdir -p /etc/cloudflared
+    sudo cp ~/.cloudflared/config.yml /etc/cloudflared/config.yml
+    sudo cloudflared service install
     sudo systemctl enable --now cloudflared
 
 دستور `cloudflared tunnel list` تانل‌ها را نشان می‌دهد.
