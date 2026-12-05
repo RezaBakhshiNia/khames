@@ -27,15 +27,16 @@
 بنابراین نیازی به باز کردن پورت روی مودم/فایروال نیست.
 
 ### ۱) نصب cloudflared
-    # اوبونتو/دبیان (amd64)
-    curl -L https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-amd64 \
-      -o ~/.local/bin/cloudflared && chmod +x ~/.local/bin/cloudflared
+    curl -L https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-amd64 -o /tmp/cloudflared
+    sudo install -m 755 /tmp/cloudflared /usr/local/bin/cloudflared
     cloudflared --version
 
 ### ۲) تست سریع بدون دامنه (رایگان)
     cloudflared tunnel --url http://127.0.0.1:8585
 
 یک آدرس موقت `https://....trycloudflare.com` چاپ می‌شود. این روش برای تست است و با هر بار اجرا آدرس عوض می‌شود.
+
+> پورت 8585 فقط داخلی است؛ Cloudflare آدرس عمومی را روی HTTPS (پورت 443) ارائه می‌دهد.
 
 ### ۳) تانل دائمی با دامنه (روی Cloudflare)
     cloudflared tunnel login
