@@ -1,0 +1,8 @@
+# این فایل نمونه است؛ آن را در ~/.cloudflared/config.yml کپی و مقادیر را جایگزین کنید.
+tunnel: etekaf
+credentials-file: /home/USER/.cloudflared/<TUNNEL-ID>.json
+
+ingress:
+  - hostname: etekaf.example.com
+    service: http://127.0.0.1:8585
+  - service: http_status:404
