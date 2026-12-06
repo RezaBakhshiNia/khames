@@ -15,3 +15,14 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 Upgrade reminders emitted by this project's installed Next.js CLI during `next dev` or `next build` are part of the `experimental.agentUpgrade` workflow. Follow these reminders' instructions while respecting user instructions declining upgrades.
 
 <!-- END:nextjs-agent-upgrade -->
+
+<!-- BEGIN:project-design-rules -->
+
+## Design system (required reading)
+
+Before changing any UI, read `docs/design-system.md` and use the tokens in `app/styles/tokens.css`.
+Reuse the emerald/gold/cream palette, the gold lattice pattern, Vazirmatn for Persian and
+`me_quran` (`.font-quran`) only for Arabic/Quran/dua text. Public pages live in `app/(site)`;
+do not add site chrome to the admin panel or registration wizard.
+
+<!-- END:project-design-rules -->

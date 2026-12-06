@@ -1,15 +1,4 @@
-:root {
-  --green-900: #0b3a2b;
-  --green-700: #0f5a41;
-  --green-600: #17724f;
-  --green-100: #e6f2ec;
-  --gold: #c9a227;
-  --gold-soft: #f1e3ae;
-  --cream: #fbf8ef;
-  --ink: #1f2d27;
-  --muted: #5d6f66;
-  --err: #b3261e;
-}
+/* Design tokens live in app/styles/tokens.css (imported by app/layout.tsx). */
 * {
   box-sizing: border-box;
 }

@@ -146,14 +146,14 @@ export default function Wizard() {
 
   if (!ready) {
     return (
-      <main className="shell">
+      <div className="shell">
         <div className="card boot" role="status">در حال بازیابی ثبت‌نام…</div>
-      </main>
+      </div>
     );
   }
 
   return (
-    <main className="shell">
+    <div className="shell">
       <div className="card">
         {restored && stage >= 1 && stage <= 3 && (
           <div className="resume" role="status">ادامه ثبت‌نام شما بازیابی شد؛ از همان مرحله ادامه دهید.</div>
@@ -295,6 +295,6 @@ export default function Wizard() {
           </section>
         )}
       </div>
-    </main>
+    </div>
   );
 }
