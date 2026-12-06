@@ -1,17 +1,21 @@
-# فرم ثبت‌نام اعتکاف (Next.js 16، فارسی و راست‌به‌چپ)
+# وب‌سایت مسجد خامس آل عبا و ثبت‌نام اعتکاف (Next.js 16)
 
 ## اجرا
     npm install
-    cp .env.example .env.local     # ADMIN_PASSWORD و SESSION_SECRET را عوض کنید
+    cp .env.example .env.local     # ADMIN_PASSWORD، SESSION_SECRET و NEXT_PUBLIC_SITE_URL را عوض کنید
     npm run build
     npm start                      # http://localhost:8585
 
 نیازمندی: Node.js نسخه ۲۰.۹ یا بالاتر.
 
-- تصویر خوش‌آمدگویی: فایل را با نام `public/images/welcome.jpg` بگذارید (یا مسیر را در `lib/config.ts` عوض کنید).
+- صفحات سایت: `/` خانه، `/register` ثبت‌نام، `/events` برنامه‌ها، `/about` درباره مسجد، `/contact` تماس.
+- محتوای سایت (نام، تلفن، نشانی، برنامه‌ها و آیه) در `lib/site.ts` ویرایش می‌شود.
+- دیزاین‌سیستم و توکن‌ها: `docs/design-system.md`، `app/styles/tokens.css` و `app/styles/site.css`.
+- فونت عربی/قرآن `me_quran` در `app/fonts/` و با کلاس `.font-quran` استفاده می‌شود.
 - هر ثبت‌نام شامل والد و حداقل ۱ و حداکثر ۸ همراه است؛ سن همراهان باید ۶ سال یا بیشتر باشد.
-- پنل مدیریت: `/admin` (جست‌وجو و فیلتر ثبت‌نام‌ها، مشاهده جزئیات خانواده و رسید، آمار کلی و خروجی CSV).
-- داده‌ها در پوشه‌ی `data/` ذخیره می‌شوند؛ از آن بکاپ بگیرید. این پوشه در گیت نیست.
+- پنل مدیریت: `/admin` (جست‌وجو و فیلتر، جزئیات خانواده و رسید، آمار و خروجی CSV).
+- داده‌ها در `data/` ذخیره می‌شوند؛ از آن بکاپ بگیرید. این پوشه و `.env.local` در گیت نیستند.
+- تصویر هیرو: `public/images/welcome.jpg`.
 
 ## اجرای پایدار (همیشه روشن)
     npm i -g pm2
